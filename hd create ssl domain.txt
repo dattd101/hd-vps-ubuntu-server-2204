@@ -1,0 +1,6 @@
+sudo certbot certonly --webroot \
+  -w /var/www/wp_pcccanhuy \
+  -d pcccanhuy03.sku.io.vn
+  
+// hoặc dùng
+sudo certbot certonly --webroot -w /var/www/wp_pcccanhuy -d pcccanhuy03.sku.io.vn
